@@ -16,7 +16,8 @@ while True:
 
         "device_id": "DEV_014",
 
-        "station_id": "ST_07",
+        "station_id": "1",
+        "product_id": "1",
 
         "timestamp": datetime.utcnow().isoformat(),
 
